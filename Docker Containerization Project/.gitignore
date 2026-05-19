@@ -1,0 +1,14 @@
+# Security: Do not commit environment variables!
+.env
+
+# Maven and Compiled Java code
+target/
+*.class
+*.jar
+*.war
+
+# IDE configuration files
+.idea/
+*.iml
+.vscode/
+.settings/
